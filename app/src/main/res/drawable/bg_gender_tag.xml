@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Color de fondo (puedes usar tu colorPrimaryLight o un gris claro) -->
+    <solid android:color="#E8F0FE" />
+
+    <!-- Bordes redondeados para que parezca una etiqueta (Pill shape) -->
+    <corners android:radius="16dp" />
+
+    <!-- Opcional: un borde muy sutil -->
+    <stroke
+        android:width="1dp"
+        android:color="#D2E3FC" />
+</shape>
