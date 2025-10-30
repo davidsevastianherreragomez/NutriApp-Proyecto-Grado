@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_home">
+
+    <!-- Home -->
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.proyecto.nutriapp.ui.fragments.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+
+        <!-- Ir a recetas -->
+        <action
+            android:id="@+id/action_homeFragment_to_recetasFragment"
+            app:destination="@id/recetasFragment" />
+
+        <!-- Ir al detalle (por si se usa el adaptador en Home) -->
+        <action
+            android:id="@+id/action_homeFragment_to_detalleRecetaFragment"
+            app:destination="@id/detalleRecetaFragment" />
+    </fragment>
+
+    <!-- Favoritos -->
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.proyecto.nutriapp.ui.fragments.dashboard.DashboardFragment"
+        android:label="Favoritos"
+        tools:layout="@layout/fragment_dashboard">
+
+        <!-- Ir al detalle -->
+        <action
+            android:id="@+id/action_dashboardFragment_to_detalleRecetaFragment"
+            app:destination="@id/detalleRecetaFragment" />
+    </fragment>
+
+    <!-- Configuración -->
+    <fragment
+        android:id="@+id/navigation_notifications"
+        android:name="com.proyecto.nutriapp.ui.fragments.notifications.NotificationsFragment"
+        android:label="Configuración"
+        tools:layout="@layout/fragment_notifications" />
+
+    <!-- Recetas -->
+    <fragment
+        android:id="@+id/recetasFragment"
+        android:name="com.proyecto.nutriapp.ui.fragments.recetas.RecetasFragment"
+        android:label="Recetas"
+        tools:layout="@layout/fragment_recetas">
+
+        <!-- Ir al detalle -->
+        <action
+            android:id="@+id/action_recetasFragment_to_detalleRecetaFragment"
+            app:destination="@id/detalleRecetaFragment" />
+    </fragment>
+
+    <!-- Detalle de receta -->
+    <fragment
+        android:id="@+id/detalleRecetaFragment"
+        android:name="com.proyecto.nutriapp.ui.fragments.detalle.DetalleRecetaFragment"
+        android:label="Detalle de receta"
+        tools:layout="@layout/fragment_detalle_receta" />
+</navigation>

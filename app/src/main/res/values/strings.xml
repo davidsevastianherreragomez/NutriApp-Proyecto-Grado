@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">NutriApp</string>
+    <string name="title_page_login">Bienvenido a Nuestro Proyecto</string>
+    <string name="ho_letto_e_accettato_i_termini_e_le_condizioni">He leido y acepto </string>
+    <string name="terms"><b><u>terminos y condiciones</u></b> </string>
+    <string name="please_wait">Porfavor espera&#8230;</string>
+    <string name="please_click_back_again_to_exit">por favor de click otra vez para continuar</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Me gusta</string>
+    <string name="title_notifications">Configuracion</string>
+    <string name="settings">Configuracion</string>
+    <string name="ha_dimenticato_la_password"><u>Has olvidado la contraseña</u></string>
+    <string name="iscriviti_qui">Inscribete aqui</string>
+    <string name="torna_al_login"><u>De vuelta al login</u></string>
+</resources>
